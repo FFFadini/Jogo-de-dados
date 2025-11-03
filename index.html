@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassinooo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>
+      <span class="wave">C</span><span class="wave">a</span><span class="wave">s</span><span class="wave">s</span><span class="wave">i</span><span class="wave">n</span><span class="wave">o</span>
+    </h1>
+    <div class="area-jogador">
+        <img id="foto_dado1" src="Dados/dado_1.png" width="150px">
+        <img id="foto_dado2" src="Dados/dado_1.png" width="150px">
+        <br><br>
+        <p>Resultado do Jogador: <span class="jogador-resultado" id="resultadoJogador">0</span></p>
+    </div>
+    <br><br>
+    <div class="area-banca">
+        <img id="foto_dadoV1" src="Dados/dadoV_1.png" width="150px">
+        <img id="foto_dadoV2" src="Dados/dadoV_1.png" width="150px">
+        <br><br>
+        <p>Resultado da Banca: <span class="banca-resultado" id="resultadobanca">0</span></p>
+    </div>
+    <br><br>
+    <button onclick="jogar()">Jogar</button>
+    <br><br>
+    <div class="resultados">
+        <h2>Resultados</h2>
+        <ul id="resultado">
+            <li></li>
+        </ul>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

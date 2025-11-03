@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0B1220;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    position: absolute;
+    top: 0;
+    margin: 30px 0;
+    text-align: center;
+    font-size: 72px;
+    background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/*Area para mudaar a aparencia da lista de resultados*/
+.resultados {
+    position: absolute;
+    top: 65%;
+    margin: 30px 0;
+    font-size: 28px;
+    color: antiquewhite;
+}
+
+.resultados ul{
+    position: absolute;
+    top: 75%;
+    list-style-type: none;
+    width: 225px;
+    height: 200px; 
+    font-size: 20px;
+    overflow-y: auto;
+    color: rgb(243, 138, 0);
+    margin: 30px 0;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: antiquewhite;
+}
+
+.resultados li {
+    background: #0F172B;
+    padding: 8px;
+    margin-bottom: 5px;
+    border: 1px solid rgba(255, 255, 255, .1);
+}
+
+p{
+    font-size: 15px;
+    color: #fff;
+}
+
+.area-jogador {
+    position: relative;
+    left: -70px;
+    width: 420px;
+    background: #0F172B;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(2px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.jogador-resultado{
+    text-shadow: 1px 1px 5px #000000, 0 0 10px rgba(0,0,0,0.5);
+    font-size: 36px;
+    text-align: center;
+    color: #fff;
+}
+
+.area-banca {
+    position: relative;
+    left: 70px;
+    width: 420px;
+    background: #0F172B;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(2px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.banca-resultado{
+    text-shadow: 1px 1px 5px #000000, 0 0 10px rgba(0,0,0,0.5);
+    font-size: 36px;
+    text-align: center;
+    color: #fff;
+}
+
+button {
+    position: absolute;
+    margin-top: 0;
+    background-color: #20442750;
+    border: 1px solid rgba(39, 179, 24, 0.42);
+    border-radius: 10px;
+    color: #48D77C;
+    font-weight: 700;
+    cursor: pointer;
+    outline: none;
+    font-size: 17px;
+    width: 100px;
+    height: 50px; 
+    transition: all 0.3s ease; 
+}
+
+button:hover {
+    background-color: #133d39;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+/*essa parte foi com ajuda do GPT, para animar as letras*/
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  20% { transform: translateY(-20px); }
+  40% { transform: translateY(0); }
+}
+
+/* Aqui altera as letras uma por uma e adiciona o "animation" onde cria o efeito de subir*/
+.wave {
+  display: inline-block;
+  animation: wave 1.2s infinite;
+  font-size: 72px;
+  font-weight: bold;
+  background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/*Adiciona um delei para criar um efeito de onda para as letras*/
+.wave:nth-child(1) { animation-delay: 0s; }
+.wave:nth-child(2) { animation-delay: 0.1s; }
+.wave:nth-child(3) { animation-delay: 0.2s; }
+.wave:nth-child(4) { animation-delay: 0.3s; }
+.wave:nth-child(5) { animation-delay: 0.4s; }
+.wave:nth-child(6) { animation-delay: 0.5s; }
+.wave:nth-child(7) { animation-delay: 0.6s; }
